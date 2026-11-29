@@ -19,4 +19,4 @@ jobs:
           node-version: '18'
 
       - name: Ejecutar pruebas unitarias de EcoPalmeras
-        run: npm test
+        run: node ecopalmeras.test.js
