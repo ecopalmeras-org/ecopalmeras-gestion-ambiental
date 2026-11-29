@@ -1,1 +1,10 @@
-package.json
+{
+  "name": "ecopalmeras-gestion-ambiental",
+  "version": "1.0.0",
+  "description": "Sistema de Gestion Administrativa Ambiental - Residencial Palmeras",
+  "main": "ecopalmeras.js",
+  "scripts": {
+    "test": "node ecopalmeras.test.js"
+  },
+  "license": "MIT"
+}
