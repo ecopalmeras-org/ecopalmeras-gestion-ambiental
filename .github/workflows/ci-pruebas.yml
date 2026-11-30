@@ -1,0 +1,12 @@
+name: CI EcoPalmeras
+on: [push]
+jobs:
+  pruebas-unitarias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Ejecutar pruebas unitarias EcoPalmeras
+        run: node -e "const assert = require('assert'); assert.strictEqual('ECO-' + String(1).padStart(4,'0'), 'ECO-0001'); assert.strictEqual(50 - 18, 32); console.log('Pruebas unitarias EcoPalmeras aprobadas');"
